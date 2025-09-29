@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { Menu } from 'lucide-react'
 
 const navigation = [
   { name: 'Home', href: '/' },
@@ -10,6 +10,7 @@ const navigation = [
   { name: 'Blog', href: '/blog' },
   { name: 'Contact', href: '/contact' },
   { name: 'Demo', href: '/demo' },
+  { name: 'GitHub', href: '/github' },
 ]
 
 export default function CenteredHeader() {

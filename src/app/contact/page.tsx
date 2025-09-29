@@ -31,7 +31,7 @@ export default function Contact() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Contact Us</h2>
           <p className="mt-2 text-lg leading-8 text-gray-600">
-            Get in touch with our team. We'd love to hear from you.
+            Get in touch with our team. We&apos;d love to hear from you.
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-xl sm:mt-20">
@@ -119,7 +119,7 @@ export default function Contact() {
             <div>
               <h3 className="text-lg font-semibold text-gray-900">Get in Touch</h3>
               <p className="mt-2 text-gray-600">
-                We're here to help and answer any question you might have.
+                We&apos;re here to help and answer any question you might have.
               </p>
               <div className="mt-4 space-y-2">
                 <p className="text-gray-600">

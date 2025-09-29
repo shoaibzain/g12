@@ -46,7 +46,7 @@ export default function LayoutSelector() {
                 Choose a layout preset to change the header and footer style:
               </p>
               
-              {Object.entries(layoutPresets).map(([preset, _]) => (
+              {Object.entries(layoutPresets).map(([preset]) => (
                 <button
                   key={preset}
                   onClick={() => {

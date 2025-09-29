@@ -8,7 +8,7 @@ export default function About() {
             Building Modern Web Experiences
           </p>
           <p className="mt-6 text-lg leading-8 text-gray-600">
-            We've transitioned from WordPress to Next.js to provide better performance, 
+            We&apos;ve transitioned from WordPress to Next.js to provide better performance, 
             enhanced security, and superior user experiences. Our modern approach to web 
             development ensures your site stays fast and reliable.
           </p>

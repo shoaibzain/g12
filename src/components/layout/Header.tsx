@@ -10,6 +10,7 @@ const navigation = [
   { name: 'Blog', href: '/blog' },
   { name: 'Contact', href: '/contact' },
   { name: 'Demo', href: '/demo' },
+  { name: 'GitHub', href: '/github' },
 ]
 
 export default function Header() {
