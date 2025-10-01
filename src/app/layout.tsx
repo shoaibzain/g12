@@ -4,6 +4,7 @@ import "./globals.css";
 import { LayoutProvider } from "@/components/layout/LayoutProvider";
 import DynamicLayout from "@/components/layout/DynamicLayout";
 import LayoutSelector from "@/components/layout/LayoutSelector";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -36,6 +37,7 @@ export default function RootLayout({
           </DynamicLayout>
           <LayoutSelector />
         </LayoutProvider>
+        <SpeedInsights />
       </body>
     </html>
   );

@@ -24,3 +24,45 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* G12 Brand Gradient */
+.bg-g12-gradient {
+  background: rgb(214, 164, 86);
+  background: linear-gradient(42deg, rgba(214, 164, 86, 1) 0%, rgba(171, 129, 52, 1) 70%);
+}
+
+.bg-g12-primary {
+  background: rgb(214, 164, 86);
+}
+
+.bg-g12-primary2 {
+  background: rgba(171, 129, 52, 1);
+}
+
+@keyframes tada {
+  0% {
+    transform: scale3d(1, 1, 1);
+  }
+  10%,
+  20% {
+    transform: scale3d(0.95, 0.95, 0.95) rotate3d(0, 0, 1, -3deg);
+  }
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: scale3d(1.05, 1.05, 1.05) rotate3d(0, 0, 1, 3deg);
+  }
+  40%,
+  60%,
+  80% {
+    transform: scale3d(1.05, 1.05, 1.05) rotate3d(0, 0, 1, -3deg);
+  }
+  100% {
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+.animate-tada {
+  animation: tada 1.5s ease-in-out infinite;
+}
